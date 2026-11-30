@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<int> dp;
     int solve(int n,int i){
-        if(i==n){
+        if(n==i){
             return 1;
         }
         if(i>n) return 0;
